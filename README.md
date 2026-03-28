@@ -1,5 +1,4 @@
 # shashank25bme10012
-Gemini said
 Hi, I'm Shashank Kumar 👋
 🎓 Mechanical Engineering Student
 VIT Bhopal University | Expected Graduation: 2029
